@@ -1,0 +1,6 @@
+{
+  "name": "Optimus Elita",
+  "description": "Dual-persona AI personal and phone-operating assistant featuring Optimus and Elita with natural caring conversation, live camera environment understanding, voice interaction, and internet lookup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

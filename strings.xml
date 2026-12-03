@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Optimus Elita</string>
+    <string name="nav_companion">Companion</string>
+    <string name="nav_vision">Vision</string>
+    <string name="nav_phone_hub">Phone &amp; Web</string>
+    <string name="nav_settings">Persona</string>
+
+    <string name="elita_name">Elita</string>
+    <string name="elita_tagline">Warm, Caring Companion</string>
+    <string name="optimus_name">Optimus</string>
+    <string name="optimus_tagline">Calm, Capable Co-Pilot</string>
+
+    <string name="chat_input_hint">Talk naturally or give a phone command…</string>
+    <string name="vision_prompt_hint">Ask about what the camera sees…</string>
+    <string name="web_search_hint">Search live internet or enter URL…</string>
+
+    <string name="permission_camera_title">Camera Access Needed</string>
+    <string name="permission_camera_rationale">Optimus and Elita use your front or rear camera to understand your surroundings, read signs or objects, and respond naturally to your environment.</string>
+    <string name="permission_camera_grant">Enable Camera</string>
+    <string name="permission_audio_rationale">Microphone access lets you talk naturally by voice with Optimus and Elita.</string>
+</resources>
